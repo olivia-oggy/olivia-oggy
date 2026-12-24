@@ -85,10 +85,27 @@
 
 ---
 
-<h3 align="center">
-  💻 Learn. Build. Innovate. Repeat.
-</h3>
 
-<p align="center">
-  🚀 Turning ideas into code, one commit at a time.
-</p>
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&duration=2500&pause=1000&color=FF00FF&center=true&vCenter=true&width=800&lines=%E2%9A%A1+LEARN.+BUILD.+INNOVATE.+REPEAT.;%F0%9F%9A%80+CODE+YOUR+DREAMS+INTO+REALITY.;%F0%9F%94%A5+NO+LIMITS.+JUST+POSSIBILITIES." />
+
+  <br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00DBDE,50:FC00FF,100:7928CA&height=3&section=header" width="80%"/>
+
+  <h3> ✨ Turning Imagination Into Innovation ✨ </h3>
+
+  <p>
+    <i>Every commit is a step closer to something extraordinary.</i>
+  </p>
+
+  <img src="https://img.shields.io/badge/⚡_DREAM-BIG-ff00ff?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/💻_CODE-WILD-00dbde?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🚀_STAY-UNSTOPPABLE-7928ca?style=for-the-badge"/>
+
+  <br/><br/>
+
+  **『 OGGY 』 — CREATING MY OWN DIGITAL UNIVERSE.**
+
+</div>
