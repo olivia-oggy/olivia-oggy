@@ -1,33 +1,104 @@
-<h1 align="center">Hi 👋, I'm ! OGGY</h1>
-<h3 align="center">👨‍💻 Aspiring Software Developer | Tech Enthusiast 🤖Passionate about programming, automation, and building useful digital experiences.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=olivia-oggy&label=Profile%20views&color=0e75b6&style=flat" alt="olivia-oggy" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=olivia-oggy" alt="olivia-oggy" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently working on **Telegram & Discord Music Bot**
-
-- 🌱 I’m currently learning **HTML CSS Python Java**
-
-- 🤝 I’m looking for help with **Automation**
-
-- 👨‍💻 All of my projects are available at [https://github.com/olivia-oggy](https://github.com/olivia-oggy)
-
-- 💬 Ask me about **Automation, APIs, and Software Development**
-
-- ⚡ Fun fact **🚀 Turning ideas into code, one project at a time.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/oggy_4_olivia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oggy_4_olivia" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/B2PUW7bf" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/B2PUW7bf" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://github.com/olivia-oggy.png"
+       width="180"
+       height="180"
+       style="border-radius: 50%;"
+       alt="OGGY Profile Picture"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<h1 align="center">Hey, I'm OGGY! 👋</h1>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=olivia-oggy&show_icons=true&locale=en" alt="olivia-oggy" /></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Telegram+%26+Discord+Bot+Developer;Tech+Enthusiast;Learning+HTML+%7C+CSS+%7C+Python+%7C+Java;Turning+Ideas+Into+Code+%F0%9F%9A%80"
+       alt="Animated Developer Introduction"/>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=olivia-oggy&" alt="olivia-oggy" /></p>
+<p align="center">
+  👨‍💻 Aspiring Software Developer
+  <br/>
+  🤖 Telegram & Discord Bot Developer
+  <br/>
+  🚀 Passionate about Programming & Automation
+</p>
+
+<hr/>
+
+
+
+
+
+
+## 💫 About Me
+
+- 🔭 Currently working on **Telegram & Discord Music Bots**
+- 🌱 Currently learning **HTML, CSS, Python & Java**
+- 🤖 Interested in **Bot Development & Automation**
+- ⚙️ Exploring **APIs, Backend Development & Software Engineering**
+- 🤝 Looking to collaborate on **Automation & Bot Projects**
+- 💬 Ask me about **Python, Bots, APIs & Programming**
+- 🎯 Goal: Become a skilled Software Developer.
+- ⚡ Fun fact: **Every great project starts with a simple idea!**
+
+---
+
+## 🛠️ Languages & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,python,java,git,github,vscode,linux" alt="Tech Stack" />
+</p>
+
+## 🤖 Bot Development
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Discord_Bots-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <img src="https://img.shields.io/badge/Automation-00C853?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=olivia-oggy&show_icons=true&theme=tokyonight&hide_border=true" />
+  
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=olivia-oggy&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=olivia-oggy&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://instagram.com/oggy_4_olivia">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://discord.gg/B2PUW7bf">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="https://github.com/olivia-oggy">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💻 Learn. Build. Innovate. Repeat.
+</h3>
+
+<p align="center">
+  🚀 Turning ideas into code, one commit at a time.
+</p>
